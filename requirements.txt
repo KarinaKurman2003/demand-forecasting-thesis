@@ -1,0 +1,16 @@
+# Core
+pandas
+numpy
+scikit-learn
+matplotlib
+
+# Gradient boosting
+catboost
+lightgbm
+xgboost
+
+# I/O
+openpyxl
+
+# (Optional) classical time series
+statsmodels
